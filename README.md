@@ -1,19 +1,23 @@
-Web3 Trading Team – Data Science Assignment
+# Market Sentiment vs Trader Behaviour Analysis
 
-This repository contains my complete submission for the Market Sentiment vs Trader Behaviour Analysis assignment as part of the Web3 Trading Team Data Science Internship process.
+This project explores how cryptocurrency market sentiment influences trader behaviour by combining the **Bitcoin Fear & Greed Index** with **trade-level market data**.  
+The goal is to understand how emotions such as *fear* and *greed* correlate with trading actions, profitability, and market participation.
 
-📁 Project Structure
-ds_<your_name>/
+---
+
+## 📁 Project Structure
+
+```
+Market_Sentiment_vs_Trader_Behaviour_Analysis/
 │
-├── notebook_1.ipynb           # Main EDA notebook (required)
-├── notebook_2.ipynb           # Optional advanced analysis
+├── notebook_1.ipynb           # Main analysis & complete EDA
 │
-├── csv_files/                 # Raw + processed datasets
-│     ├── trader_data.csv
+├── csv_files/                 # Raw and processed datasets
 │     ├── fear_greed.csv
+│     ├── trader_data.csv
 │     └── merged_data.csv
 │
-├── outputs/                   # All generated charts (PNG)
+├── outputs/                   # Generated charts and visual insights
 │     ├── sentiment_distribution.png
 │     ├── profit_vs_sentiment.png
 │     ├── volume_vs_sentiment.png
@@ -26,119 +30,90 @@ ds_<your_name>/
 │     ├── profitable_symbols.png
 │     ├── sentiment_time_trend.png
 │     ├── avg_profit_by_hour.png
-│     └── (others as generated)
 │
-├── ds_report.pdf              # Final summarized report (required)
-└── README.md                  # Project documentation (this file)
+├── ds_report.pdf              # Human-readable project report
+└── README.md                  # Documentation
+```
 
-🎯 Project Objective
+---
 
-The goal of this assignment is to analyze how market sentiment (Fear/Greed) impacts trader behaviour using:
+## 📊 Project Overview
 
-Bitcoin Fear & Greed Index
+This project investigates:
 
-Hyperliquid historical trader dataset
+- How market sentiment (Fear, Greed, Neutral, etc.) impacts trading decisions  
+- Profitability patterns across sentiment phases  
+- Trading volume behaviour  
+- Differences in buy/sell actions  
+- Time-based trading performance (hourly trends)  
+- Which crypto assets are most traded and most profitable  
+- Multi-factor EDA to uncover relationships between sentiment and trader behaviour  
 
-The analysis focuses on:
+The analysis is entirely exploratory (EDA) and focuses on delivering insights from real trading data.
 
-Profitability patterns
+---
 
-Trading volume changes
+## 🔧 Features & Analysis Performed
 
-Risk-taking behaviour
+### **Data Preparation**
+- Standardized column names  
+- Converted timestamps  
+- Merged trading data with sentiment data  
+- Cleaned missing values  
+- Extracted hourly and date-based features  
 
-Buy/Sell tendencies
+### **Exploratory Data Analysis**
+- Sentiment distribution  
+- Profit vs sentiment  
+- Volume vs sentiment  
+- Buy vs Sell breakdown  
+- Trade count differences  
+- Average PnL & average trade size  
+- Distribution plots (PnL, volume)  
+- Outlier detection  
+- Most traded coins  
+- Most profitable coins  
+- Sentiment trend over time  
+- Hour-wise average profit  
 
-Hourly trading habits
+All corresponding visualizations are saved in `outputs/`.
 
-Symbol-level performance
+---
 
-📓 Notebook Explanations
-✅ notebook_1.ipynb (Required)
+## 📄 Report
 
-Contains the full data preparation + EDA pipeline:
+A complete, easy-to-read report summarizing the insights is available here:
 
-Import libraries
+👉 **ds_report.pdf**
 
-Load datasets
+The report includes:
+- Project introduction  
+- Data explanation  
+- Human-readable insights  
+- Clear conclusions drawn from visual analysis  
 
-Preprocessing
+---
 
-Merge sentiment with trader data
+## ▶️ Running the Project
 
-Exploratory Data Analysis:
+### **Google Colab**
+1. Open `notebook_1.ipynb` in Colab  
+2. Upload CSV files when prompted (or mount Drive)  
+3. Run all cells sequentially  
+4. Visual outputs will be generated in the `outputs/` folder  
 
-Sentiment distribution
+---
 
-Profit vs sentiment
+## 🛠 Tools & Technologies
+- Python  
+- Pandas  
+- NumPy  
+- Matplotlib  
+- Seaborn  
+- Google Colab / Jupyter Notebook  
 
-Volume vs sentiment
+---
 
-Buy vs Sell trade behaviour
-
-Trade count distribution
-
-Average profit & volume
-
-PnL distribution + outlier check
-
-Most traded coins
-
-Most profitable coins
-
-Sentiment trend over time
-
-Average profit by hour
-
-All charts are exported to /outputs.
-
-
-📄 Final Report
-
-ds_report.pdf provides a clear, humanized summary including:
-
-Project overview
-
-Methodology
-
-Key insights
-
-Visual explanations
-
-Conclusion
-
-This report highlights how sentiment meaningfully impacts trader behaviour.
-
-▶️ How to Run the Project
-Google Colab
-
-Open notebook_1.ipynb in Google Colab
-
-Upload CSVs when prompted (or mount Google Drive)
-
-Run cells one by one
-
-All charts will automatically save to outputs/
-
-For extended analysis, open and run notebook_2.ipynb.
-
-✔️ Submission Checklist
-
-notebook_1.ipynb
-
-csv_files folder
-
-outputs folder (all visuals)
-
-ds_report.pdf
-
-README.md
-
-Google Colab share link
-
-GitHub repository with exact structure
+**Prasad**  
 
 
-Prepared By:-
-
-Juvvala Sri Varaprasad
